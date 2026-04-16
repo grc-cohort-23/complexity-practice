@@ -200,6 +200,7 @@ public class Main {
     }
     return false;
   }
+  
   // Rewrite hasCommon so it does the same thing as hasCommon, but with a better time complexity.
   // Do not change the datatype of wordSet or wordList.
   // assume that each String is bounded by a constant length
